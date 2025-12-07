@@ -1,0 +1,11 @@
+id,code,name,department_id,credit_hours,course_type,sections,faculty_ids
+C001,CSE101,Introduction to Programming,CSE,3,Theory,"CSE2022A,CSE2022B","F001,F002,F003"
+C002,CSE102,Programming Lab,CSE,1,Lab,"CSE2022A,CSE2022B","F001,F003"
+C003,CSE201,Data Structures,CSE,3,Theory,"CSE2023A","F002,F010"
+C004,CSE202,Algorithms,CSE,3,Theory,"CSE2023A","F001,F010"
+C005,EEE101,Circuit Theory,EEE,3,Theory,"EEE2022A,EEE2023A","F004,F005"
+C006,EEE102,Electronics Lab,EEE,1,Lab,"EEE2022A","F004"
+C007,CE101,Engineering Mechanics,CE,3,Theory,"CE2022A","F006"
+C008,BBA101,Principles of Management,BBA,3,Theory,"BBA2022A,BBA2022B","F007,F008"
+C009,BBA102,Business Mathematics,BBA,3,Theory,"BBA2022A,BBA2022B","F007"
+C010,CSE301,Database Systems,CSE,3,Theory,"CSE2022A","F002,F003"

@@ -1,0 +1,12 @@
+id,name,capacity,room_type
+R101,Room 101,50,Lecture
+R102,Room 102,60,Lecture
+R103,Room 103,45,Lecture
+R104,Room 104,40,Lecture
+R105,Room 105,55,Lecture
+R201,Room 201,50,Lecture
+R202,Room 202,60,Lecture
+LAB1,Computer Lab 1,30,Lab
+LAB2,Computer Lab 2,35,Lab
+LAB3,Electronics Lab,30,Lab
+LAB4,Physics Lab,25,Lab

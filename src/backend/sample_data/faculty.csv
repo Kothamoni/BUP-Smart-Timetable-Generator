@@ -1,0 +1,11 @@
+id,name,department_id,preferred_days,preferred_times
+F001,Dr. Ahmed Rahman,CSE,"Sunday,Monday,Tuesday","08:00-09:30,09:30-11:00"
+F002,Prof. Sarah Khan,CSE,"Monday,Wednesday","09:30-11:00,11:00-12:30"
+F003,Dr. Mohammad Ali,CSE,"Sunday,Tuesday,Thursday","08:00-09:30,11:00-12:30"
+F004,Dr. Fatima Begum,EEE,"Sunday,Monday","08:00-09:30,09:30-11:00"
+F005,Prof. Kamal Hossain,EEE,"Tuesday,Wednesday,Thursday","09:30-11:00,14:00-15:30"
+F006,Dr. Rahim Uddin,CE,"Sunday,Wednesday","08:00-09:30,11:00-12:30"
+F007,Prof. Nadia Islam,BBA,"Monday,Tuesday,Thursday","09:30-11:00,11:00-12:30"
+F008,Dr. Jamal Ahmed,BBA,"Sunday,Wednesday","08:00-09:30,14:00-15:30"
+F009,Prof. Shirin Akter,ENG,"Monday,Tuesday","09:30-11:00,11:00-12:30"
+F010,Dr. Hassan Mahmud,CSE,"Wednesday,Thursday","08:00-09:30,09:30-11:00"
